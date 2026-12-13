@@ -43,41 +43,40 @@
 
 ### 论文
 
-1. **Scalable Geometric Fracture Assembly via Co-creation Space among Assemblers**  
+1. **Score-PA: Score-based 3D Part Assembly**  
+   Junfeng Cheng, Mingdong Wu, Ruiyuan Zhang, Guanqi Zhan, Chao Wu, Hao Dong  
+   BMVC 2023 / [arXiv](https://arxiv.org/abs/2309.04220)  
+   [paper](https://arxiv.org/abs/2309.04220) / [code](https://github.com/j-f-cheng/score-pa_score-based-3d-part-assembly)
+
+2. **KPL: Training-Free Medical Knowledge Mining of Vision-Language Models**  
+   Jiaxiang Liu, Tianxiang Hu, Jiawei Du, Ruiyuan Zhang, Joey Tianyi Zhou, Zuozhu Liu  
+   AAAI 2025  
+   [paper](https://arxiv.org/abs/2501.11231)
+
+3. **Scalable Geometric Fracture Assembly via Co-creation Space among Assemblers**  
    Ruiyuan Zhang, Jiaxiang Liu, Zexi Li, Hao Dong, Jie Fu, Chao Wu  
    AAAI 2024（一作）  
    [paper](https://arxiv.org/abs/2312.12340) / [code](https://github.com/Ruiyuan-Zhang/CCS) / [video](https://www.bilibili.com/video/BV1YQ4y1c7DX)
 
-2. **Leveraging Pretrained Diffusion Models for Zero-Shot Part Assembly**  
-   Ruiyuan Zhang, Qi Wang, Jiaxiang Liu, Yuchi Huo, Chao Wu  
-   IJCAI 2025  
+4. **Leveraging Pretrained Diffusion Models for Zero-Shot Part Assembly**  
+   Ruiyuan Zhang, Qi Wang, Jiaxiang Liu, Yu Zhang, Yuchi Huo, Chao Wu  
+   IJCAI 2025（一作）  
    [paper](https://www.ijcai.org/proceedings/2025/264)
 
-3. **TopoSkill-R: Topology-Aware Skill Routing for Scalable LLM Agents**  
-   ACL 2025（在投）
-
-4. **KEM: SGW-based Multi-Task Learning in Vision Tasks**  
+5. **SGW-Based Multi-task Learning in Vision Tasks**  
    Ruiyuan Zhang, Yuyao Chen, Jiaxiang Liu, Dianbing Xi, Yuchi Huo, Jie Liu, Chao Wu  
-   ACCV 2024  
+   ACCV 2025（一作）
+
+6. **KEM: SGW-based Multi-Task Learning in Vision Tasks**  
+   Ruiyuan Zhang, Yuyao Chen, Jiaxiang Liu, Dianbing Xi, Yuchi Huo, Jie Liu, Chao Wu  
+   ACCV 2024（一作）  
    [paper](https://openaccess.thecvf.com/content/ACCV2024/papers/Zhang_KEM_SGW-based_Multi-Task_Learning_in_Vision_Tasks_ACCV_2024_paper.pdf)
 
-5. **Score-PA: Score-based 3D Part Assembly**  
-   Junfeng Cheng, Mingdong Wu, Ruiyuan Zhang, Guanqi Zhan, Chao Wu, Hao Dong  
-   BMVC 2023  
-   [paper](https://arxiv.org/abs/2309.04220) / [code](https://github.com/j-f-cheng/score-pa_score-based-3d-part-assembly)
+7. **PFAvatar: Avatar Reconstruction from Multiple In-the-wild Images**  
+   Dianbing Xi, Yuan Liu, Zhijian Liu, Jingsen Zhu, Yuchi Huo, Ruiyuan Zhang, Jiayuan Lu, Rui Wang
 
-6. **KPL: Training-Free Medical Knowledge Mining of Vision-Language Models**  
-   Jiaxiang Liu, Tianxiang Hu, Jiawei Du, Ruiyuan Zhang, Joey Tianyi Zhou, Zuozhu Liu  
-   AAAI 2025 Oral  
-   [paper](https://arxiv.org/abs/2501.11231)
-
-7. **PFAvatar: Pose-Fusion 3D Personalized Avatar Reconstruction from Real-World Outfit-of-the-Day Photos**  
-   Dianbing Xi, Guoyuan An, Jingsen Zhu, Zhijian Liu, Yuan Liu, Ruiyuan Zhang, Jiayuan Lu, Yuchi Huo, Rui Wang  
-   AAAI 2026
-
-8. **Versatile Framework for Song Generation with Prompt-based Control（MultiBand）**  
-   Yu Zhang, Wenxiang Guo, Changhao Pan, Zhiyuan Zhu, Ruiqi Li, Jingyu Lu, Rongjie Huang, Ruiyuan Zhang, Zhiqing Hong, Ziyue Jiang, Zhou Zhao  
-   EMNLP 2025
+8. **MultiBand: Multi-Task Song Generation with Personalized Prompt-Based Control**  
+   Yu Zhang, Wenxiang Guo, Changhao Pan, Ruiqi Li, Zhiyuan Zhu, Rongjie Huang, Ruiyuan Zhang, Zhiqing Hong, Ziyue Jiang, et al.
 
 ### 专利
 
