@@ -1,177 +1,114 @@
-
-
 <div align=center>
-     <h1>Hi, I'm Ruiyuan Zhang. <img src="assets/zjz.jpg" align=right width="100px"/></h1>
+     <h1>张瑞元 <img src="assets/zjz_1.jpg" align=right width="200px"/></h1>
      <div>
          <span>
-             15033358021 📱
+             <img src="assets/phone-solid.svg" width="15px">
+             150-3335-8021
          </span>
          ·
          <span>
-             zhangruiyuan@zju.edu.cn 📧
+             <img src="assets/envelope-solid.svg" width="15px">
+             zhangruiyuan@zju.edu.cn
          </span>
          ·
          <span>
-             January 22, 1999 🎂
+             <img src="assets/github-brands.svg" width="15px">
+             <a href="https://github.com/Ruiyuan-Zhang">GitHub</a>
          </span>
          ·
          <span>
-             Hebei Province 📍
+             <img src="assets/rss-solid.svg" width="15px">
+             <a href="https://scholar.google.com/citations?user=Vw5X8yEAAAAJ&hl=zh-CN">Google Scholar</a>
          </span>
-     </div>
- </div>
-<br>
-
-> Now, I am planning to find a job. Should you come across any appropriate opportunities, I would greatly appreciate it if you could contact me.
-
-
-## I. Education 
-
-- **PhD in AI, College of Computer Science and Technology, Zhejiang University**  
-  Supervised by [Professor Chao Wu](https://wuchaozju.github.io/)  
-  Sep 2021 - Present 📚
-
-- **Master in Software Engineering, Zhejiang University**  
-  Supervised by [Professor Ketin Yin](https://person.zju.edu.cn/ykt)  
-  Sep 2020 - Jul 2021 🎓
-
-- **Bachelor in Software Engineering, Yanshan University**  
-  Sep 2016 - Jul 2020 📘
-
-## II. Research Achievements 
-> For latest publications, please refer to [my google scholar](https://scholar.google.com/citations?user=Vw5X8yEAAAAJ&hl=zh-CN).
-
-<div>
-     <div>
-          <a href="https://arxiv.org/abs/2309.04220" target="_blank">
-               <img src="https://github.com/Ruiyuan-Zhang/Ruiyuan-Zhang/assets/71813586/4b71b676-45fd-4371-bfdc-ae892260efbe" align="left" height="110px" />
-          </a>
-          <div>
-               <strong>Score-PA: Score-based 3D Part Assembly</strong><br>
-               Junfeng Cheng, Mingdong Wu, Ruiyuan Zhang, Guanqi Zhan, Chao Wu, Hao Dong<br>
-               ✅ The British Machine Vision Conference (BMVC) 2023<br>
-               <a href="https://arxiv.org/abs/2309.04220" target="_blank">paper</a> / <a href="https://github.com/j-f-cheng/score-pa_score-based-3d-part-assembly" target="_blank">codes</a> / supp 
-          </div>
-     </div>
-     <br><br>
-     <div>
-          <a href="https://arxiv.org/abs/2312.12340" target="_blank">
-               <img src="https://github.com/Ruiyuan-Zhang/Ruiyuan-Zhang/assets/71813586/b1b85281-8ed8-4b19-bbdb-e5f6dad186ee" align="left" height="110px" />
-          </a>
-          <div>
-               <strong>Scalable Geometric Fracture Assembly via Co-creation Space among Assemblers</strong><br>
-               Ruiyuan Zhang, Jiaxiang Liu, Zexi Li, Hao Dong, Jie Fu, Chao Wu<br>
-               ✅ AAAI Conference on Artificial Intelligence (AAAI) 2024<br>
-               <a href="https://arxiv.org/abs/2312.12340" target="_blank">paper</a> / <a href="https://github.com/Ruiyuan-Zhang/CCS" target="_blank">codes</a> / <a href="https://arxiv.org/abs/2312.12340" target="_blank">supp</a> / <a href="https://www.bilibili.com/video/BV1YQ4y1c7DX" target="_blank">video</a>  
-          </div>
-     </div>
-     <br><br>
-     <div>
-          <a href="#" target="_blank">
-               <img src="https://github.com/Ruiyuan-Zhang/Ruiyuan-Zhang/assets/71813586/9b70018e-cfef-4019-92de-8f580e964903" align="left" height="110px" />
-          </a>
-          <div>
-               <strong>KEM: SGW-based Multi-Task Learning in Vision Tasks</strong><br>
-               Ruiyuan Zhang, Yuyao Chen, Jiaxiang Liu, Dianbing Xi, Yuchi Huo, Jie Liu, Chao Wu<br>
-               ✅ Asian Conference on Computer Vision (ACCV) 2024<br>
-               <a href="https://openaccess.thecvf.com/content/ACCV2024/papers/Zhang_KEM_SGW-based_Multi-Task_Learning_in_Vision_Tasks_ACCV_2024_paper.pdf" target="_blank">paper</a> / <a href="#" target="_blank">codes</a> / supp 
-          </div>
-     </div>
-     <br><br>
-     <div>
-          <a href="https://arxiv.org/abs/2501.11231" target="_blank">
-               <img src="https://github.com/user-attachments/assets/1d36e04e-c9cf-4774-bc86-77295875249a" align="left" height="110px" />
-          </a>
-               <strong>KPL: Training-Free Medical Knowledge Mining of Vision-Language Models</strong><br>
-               Jiaxiang Liu, Tianxiang Hu, Jiawei Du, Ruiyuan Zhang, Joey Tianyi Zhou, Zuozhu Liu<br>
-               ✅ AAAI 2025 Oral<br>
-               <a href="https://arxiv.org/abs/2501.11231" target="_blank">paper</a> / <a href="#" target="_blank">codes</a> / supp 
-          </div>
-     </div>
-     <br><br>
-     <div>
-          <a href="#" target="_blank">
-               <img src="https://github.com/Ruiyuan-Zhang/Ruiyuan-Zhang/assets/71813586/843a5b1e-7c4c-48af-961a-e86336ceab03" align="left" height="110px" />
-          </a>
-          <div>
-               <strong>MultiBand: Multi-Task Song Generation with Personalized Prompt-Based Control</strong><br>
-               Yu Zhang, Wenxiang Guo, Changhao Pan, Ruiqi Li, Zhiyuan Zhu, Rongjie Huang, Ruiyuan Zhang, Zhiqing Hong, Ziyue Jiang, Zhou Zhao<br>
-               [🚧 In Progress] XXX 2025<br>
-               <a href="#" target="_blank">paper</a> / <a href="#" target="_blank">codes</a> / supp 
-          </div>
-     </div>
-     <br><br>
-     <div>
-          <a href="#" target="_blank">
-               <img src="https://github.com/Ruiyuan-Zhang/Ruiyuan-Zhang/assets/71813586/843a5b1e-7c4c-48af-961a-e86336ceab03" align="left" height="110px" />
-          </a>
-          <div>
-               <strong>xxxx xxxx xxxx xxxx xxxx</strong><br>
-               Ruiyuan Zhang, Didi Zhu, Jiaxiang Liu, Jie Liu, Jie Fu, Yuchi Huo, Chao Wu<br>
-               [🕒 Under Review] ECML-PKDD 2025<br>
-               <a href="#" target="_blank">paper</a> / <a href="#" target="_blank">codes</a> / supp 
-          </div>
-     </div>
-     <br><br>
-     <div>
-          <a href="#" target="_blank">
-               <img src="https://github.com/Ruiyuan-Zhang/Ruiyuan-Zhang/assets/71813586/843a5b1e-7c4c-48af-961a-e86336ceab03" align="left" height="110px" />
-          </a>
-          <div>
-               <strong>xxxx xxxx xxxx xxxx xxxx</strong><br>
-               Ruiyuan Zhang, Chao Wu<br>
-               [🚧 In Progress] xxxx 2025<br>
-               <a href="#" target="_blank">paper</a> / <a href="#" target="_blank">codes</a> / supp 
-          </div>
      </div>
 </div>
 
+## <img src="assets/info-circle-solid.svg" width="20px"> 个人信息
 
-## III. Internship Experience 
+- 男，1999年1月22日出生，河北邢台人，中共党员，MBA 在读
+- 研究方向：大模型后训练、办公助手（Harness）、多模态知识问答
 
-<div>
-     <div>
-          <strong>🙋‍♂️Interned at <a href="https://www.hyperchain.cn/" target="_blank">Hyperchain</a> for Blockchain technology and application research</strong>&nbsp;&nbsp;<sub>[From Nov 2019 to Mar 2021]</sub>
-          <a href="#" target="_blank">
-               <img src="https://github.com/Ruiyuan-Zhang/Ruiyuan-Zhang/assets/71813586/985ea0b0-839b-41f3-94c1-40d5732701d2" align="right" height="50px" />
-          </a>
-     </div>
-     <div>
-         <div>
-              <sub><strong>Patent 1</strong>: &nbsp;📜&nbsp;<a href="https://www.patent9.com/patent/202110017945.4.html" target="_blank">A Trusted Permission Management System and Method for Consortium Blockchain</a> (Application No. 2021100179454) </sub>
-         </div>
-         <div>
-              <sub><strong>Patent 2</strong>: &nbsp;📜&nbsp;<a href="https://www.izhuanli.com/patentservice/CN202011286074.8.html" target="_blank">Privacy Protection for Consortium Blockchain based on Group Signature and CA Multi-party Authentication</a> (Application No. 2020112860748) 
-         </div>
-         <div>
-             <sub><strong>Project 1</strong>: 🌐&nbsp;<a href="https://www.wetrustchain.com/" target="_blank">Market Supervision Chain</a>, Backend and Evidence Collection Development </sub>
-         </div>
-         <div>
-             <sub><strong>Project 2</strong>: 🌐&nbsp;<a href="https://mp.weixin.qq.com/s/Q_NAalSFYQX5B2HQZRcoVw" target="_blank">City Data · Trading Platform</a>, Frontend Development</sub>
-         </div>
-     </div>
-</div>
-               
-## IV. Awards and Honors 
+## <img src="assets/graduation-cap-solid.svg" width="20px"> 教育经历
 
-| Level | Award/Honor | Year |
-| :-: | :- | :-: |
-| CCF | 🏅 [CCF Software Capability Certification - 380 pts](https://blog.csdn.net/qq_36160277/article/details/82751577) (School Rank 1/600, National Top 0.49%) | 2018 |
-| University | 🏅 Outstanding Graduate of Yanshan University | 2020 |
-| National | 🥈 National E-commerce Challenge, Second Prize | 2018 |
-| National | 🥉 [“Zhihu Cup” CCF Programming Contest, National Third Prize](https://www.sohu.com/a/272943716_661672) | 2018 |
-| National | 👏 National Undergraduate Innovation supp, Excellent Completion (Leader) | 2017 |
-| National | 🥈 ASC Student Supercomputer Challenge, Second Prize | 2018 |
-| National | 🏆 ACM ICPC Jiaozuo Station, Excellence Award | 2018 |
-| National | 🔝 [FinTechathon WeBank Tech Competition Top Ten](https://github.com/Ruiyuan-Zhang/baize) (Team Leader) | 2021 |
-| Provincial | 🥇 CCPC Provincial First Prize | 2019 |
-| Provincial | 🥈 Blue Bridge Cup, C/C++ Programming A Group Second Prize | 2019 |
-| Provincial | 🥈 Team Programming Ladder Match, Second Prize | 2019 |
+- **博士**，浙江大学，人工智能专业，2020.09 ~ 2025.06
+- **学士**，燕山大学，软件工程专业，2016.09 ~ 2020.06
 
-## V. Others
+## <img src="assets/briefcase-solid.svg" width="20px"> 工作经历
 
-- **Communist Party of China** - Probationary Member. Dedicated to the Party's leadership, patriotic, and committed to contributing to socialism. 🌟
-- **Interests and Sports** - Enjoys an [active lifestyle](https://github.com/Ruiyuan-Zhang/Ruiyuan-Zhang/assets/71813586/4dfd7c01-2083-4a46-83be-330bf9b864da). Achieved 4th place in 1000m at the 2021 Software College Sports Meeting 🏃, and 4th in the 2023 Computer Science College Alumni Association Badminton Team Competition 🏸. Regularly engages in [fitness](https://github.com/Ruiyuan-Zhang/Ruiyuan-Zhang/assets/71813586/95717fb5-f7de-4d1d-b0af-3ab5e878cda6) 💪.
-- **Student Union Involvement** - Active participation in student union during undergraduate and postgraduate studies🎓.
+> 详细工作经历请联系本人后发送。
 
----
+## <img src="assets/project-diagram-solid.svg" width="20px"> 科研成果
+
+> 最新论文请见 [Google Scholar](https://scholar.google.com/citations?user=Vw5X8yEAAAAJ&hl=zh-CN)。
+
+### 论文
+
+1. **Scalable Geometric Fracture Assembly via Co-creation Space among Assemblers**  
+   Ruiyuan Zhang, Jiaxiang Liu, Zexi Li, Hao Dong, Jie Fu, Chao Wu  
+   AAAI 2024（一作）  
+   [paper](https://arxiv.org/abs/2312.12340) / [code](https://github.com/Ruiyuan-Zhang/CCS) / [video](https://www.bilibili.com/video/BV1YQ4y1c7DX)
+
+2. **Leveraging Pretrained Diffusion Models for Zero-Shot Part Assembly**  
+   Ruiyuan Zhang, Qi Wang, Jiaxiang Liu, Yuchi Huo, Chao Wu  
+   IJCAI 2025  
+   [paper](https://www.ijcai.org/proceedings/2025/264)
+
+3. **TopoSkill-R: Topology-Aware Skill Routing for Scalable LLM Agents**  
+   ACL 2025（在投）
+
+4. **KEM: SGW-based Multi-Task Learning in Vision Tasks**  
+   Ruiyuan Zhang, Yuyao Chen, Jiaxiang Liu, Dianbing Xi, Yuchi Huo, Jie Liu, Chao Wu  
+   ACCV 2024  
+   [paper](https://openaccess.thecvf.com/content/ACCV2024/papers/Zhang_KEM_SGW-based_Multi-Task_Learning_in_Vision_Tasks_ACCV_2024_paper.pdf)
+
+5. **Score-PA: Score-based 3D Part Assembly**  
+   Junfeng Cheng, Mingdong Wu, Ruiyuan Zhang, Guanqi Zhan, Chao Wu, Hao Dong  
+   BMVC 2023  
+   [paper](https://arxiv.org/abs/2309.04220) / [code](https://github.com/j-f-cheng/score-pa_score-based-3d-part-assembly)
+
+6. **KPL: Training-Free Medical Knowledge Mining of Vision-Language Models**  
+   Jiaxiang Liu, Tianxiang Hu, Jiawei Du, Ruiyuan Zhang, Joey Tianyi Zhou, Zuozhu Liu  
+   AAAI 2025 Oral  
+   [paper](https://arxiv.org/abs/2501.11231)
+
+7. **PFAvatar: Pose-Fusion 3D Personalized Avatar Reconstruction from Real-World Outfit-of-the-Day Photos**  
+   Dianbing Xi, Guoyuan An, Jingsen Zhu, Zhijian Liu, Yuan Liu, Ruiyuan Zhang, Jiayuan Lu, Yuchi Huo, Rui Wang  
+   AAAI 2026
+
+8. **Versatile Framework for Song Generation with Prompt-based Control（MultiBand）**  
+   Yu Zhang, Wenxiang Guo, Changhao Pan, Zhiyuan Zhu, Ruiqi Li, Jingyu Lu, Rongjie Huang, Ruiyuan Zhang, Zhiqing Hong, Ziyue Jiang, Zhou Zhao  
+   EMNLP 2025
+
+### 专利
+
+1. 一种面向联盟链的跨域访问可信权限管理系统与方法（申请号：2021100179454）  
+   [链接](https://www.patent9.com/patent/202110017945.4.html)
+2. 基于群签名和 CA 多方认证的联盟链跨链隐私保护方法（申请号：2020112860748）  
+   [链接](https://www.izhuanli.com/patentservice/CN202011286074.8.html)
+
+## <img src="assets/briefcase-solid.svg" width="20px"> 实习经历
+
+- **华为诺亚方舟实验室**，终端 AI 算法优化相关研究，2024.06 ~ 2024.10
+- **之江实验室**，Mixture-of-Experts、大规模场景重建相关研究，2023.05 ~ 2024.06
+- **趣链科技**，区块链联邦学习与共识算法相关研究，2019.11 ~ 2021.03
+
+## <img src="assets/tools-solid.svg" width="20px"> 曾获奖项及荣誉
+
+| 等级 | 奖项/荣誉 | 时间 |
+| :--: | :-- | :--: |
+| 计算机协会认证 | [第十四次 CCF CSP 认证 380 分](https://blog.csdn.net/qq_36160277/article/details/82751577)（校排名 1/600、全国前 0.49%） | 2018 |
+| 国家级 | 全国大学生电子商务“创新、创意及创业”挑战赛国家级二等奖 | 2018 |
+| 国家级 | [“知乎杯”CCF CCSP 国家级三等奖](https://www.sohu.com/a/272943716_661672) | 2018 |
+| 国家级 | 国家级大学生创业创新训练项目优秀结题（负责人） | 2017 |
+| 国家级 | ASC Student Supercomputer Challenge 二等奖 | 2018 |
+| 国家级 | ACM-ICPC（焦作站）优秀奖 | 2018 |
+| 国家级 | [FinTechathon 微众银行金融科技高校技术大赛前十名](https://github.com/Ruiyuan-Zhang/baize)（队长） | 2021 |
+| 省级 | 中国程序设计竞赛 CCPC 河北赛区一等奖 | 2019 |
+| 省级 | 第十届蓝桥杯河北赛区 C/C++ 大学 A 组二等奖 | 2019 |
+| 其他 | 国家励志奖学金；浙江大学 / 燕山大学优秀学生、优秀毕业生等 | — |
+
+## 其他
+
+- 完成浙江大学英文 MBA 相关课程学习
+- 热爱运动：软件学院运动会 1000 米第四名；计算机学院校友会羽毛球团体赛第四名
+- 本科及研究生期间参与学生会与班级工作，有组织活动经验
