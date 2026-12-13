@@ -25,7 +25,7 @@
 
 ## <img src="assets/info-circle-solid.svg" width="20px"> 个人信息
 
-- 男，1999年1月22日出生，河北邢台人，中共党员，MBA 在读
+- 男，1999年1月22日出生，河北邢台人，中共党员
 - 研究方向：大模型后训练、办公助手（Harness）、多模态知识问答
 
 ## <img src="assets/graduation-cap-solid.svg" width="20px"> 教育经历
@@ -35,7 +35,12 @@
 
 ## <img src="assets/briefcase-solid.svg" width="20px"> 工作经历
 
-> 详细工作经历请联系本人后发送。
+- **华为（北京）**，十八级高级工程师 / 算法团队 PL，2023.07 ~
+  - 办公助手 Agent 后训练框架设计
+  - 办公 Agent Harness 设计与优化
+  - 多模态问答（知识问答 / 桌面感知）
+
+> 详细工作内容请联系本人后发送。
 
 ## <img src="assets/project-diagram-solid.svg" width="20px"> 科研成果
 
