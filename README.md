@@ -32,8 +32,8 @@
 
 ## <img src="assets/info-circle-solid.svg" width="20px"> Personal Information
 
-- Male, born on 1999-01-22, from Xingtai, Hebei; CPC Member; MBA (Micro-Minor)
-- Research interests: LLM post-training, Office Assistant Harness, Multimodal Knowledge QA
+- Male, born on 1999-01-22, from Xingtai, Hebei; Member of the CPC; MBA (Micro-Minor)
+- Research interests: LLM post-training, office assistant harness, multimodal knowledge QA
 
 ## <img src="assets/graduation-cap-solid.svg" width="20px"> Education
 
@@ -76,21 +76,21 @@
 
 5. **Score-PA: Score-based 3D Part Assembly**  
    Junfeng Cheng, Mingdong Wu, Ruiyuan Zhang, Guanqi Zhan, Chao Wu, Hao Dong  
-   BMVC 2023 (Collaborator)  
+   BMVC 2023 (Co-author)  
    [paper](https://arxiv.org/abs/2309.04220) / [code](https://github.com/j-f-cheng/score-pa_score-based-3d-part-assembly)
 
 6. **KPL: Training-Free Medical Knowledge Mining of Vision-Language Models**  
    Jiaxiang Liu, Tianxiang Hu, Jiawei Du, Ruiyuan Zhang, Joey Tianyi Zhou, Zuozhu Liu  
-   AAAI 2025 (Collaborator)  
+   AAAI 2025 (Co-author)  
    [paper](https://arxiv.org/abs/2501.11231)
 
 7. **PFAvatar: Avatar Reconstruction from Multiple In-the-wild Images**  
    Dianbing Xi, Yuan Liu, Zhijian Liu, Jingsen Zhu, Yuchi Huo, Ruiyuan Zhang, Jiayuan Lu, Rui Wang  
-   AAAI 2026 (Collaborator)
+   AAAI 2026 (Co-author)
 
 8. **MultiBand: Multi-Task Song Generation with Personalized Prompt-Based Control**  
    Yu Zhang, Wenxiang Guo, Changhao Pan, Ruiqi Li, Zhiyuan Zhu, Rongjie Huang, Ruiyuan Zhang, Zhiqing Hong, Ziyue Jiang, et al.  
-   EMNLP 2026 (Collaborator)
+   EMNLP 2026 (Co-author)
 
 ### Patents
 
@@ -124,10 +124,10 @@
 | Provincial | 10th Blue Bridge Cup, Hebei C/C++ Group A, Second Prize | 2019 |
 | Provincial | Team Programming Ladder Tournament (Hebei), Second Prize | 2019 |
 | Provincial | Outstanding Graduate of Hebei Province | 2020 |
-| Other | National Encouragement Scholarship; Outstanding Graduate Student / Five-Good Student at ZJU; Three-Good Student at Yanshan University, etc. | — |
+| Other | National Encouragement Scholarship; Outstanding Graduate Student / Outstanding Student awards at ZJU and Yanshan University, etc. | — |
 
 ## Campus Practice & Others
 
 - Participated in Zhejiang University 2024 Best Project activities; completed English MBA micro-minor coursework
-- Served as class psychological counselor; involved in mobile development club activities; served in the ZJU Computer Science PhD Student Union
-- Sports: 4th place in 1000m at the Software College Sports Meet; 4th place in the Computer Science Alumni Badminton Team Competition
+- Served as class mental-health committee member; involved in mobile development club activities; served in the ZJU Computer Science PhD Student Union
+- Sports: 4th place in the 1000 m race at the Software College Sports Meet; 4th place in the Computer Science Alumni Badminton Team Competition
